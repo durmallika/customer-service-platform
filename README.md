@@ -1,4 +1,4 @@
-Customer Service Platform
+# Customer Service Platform
 
 A Java-based customer service project developed as part of the Generative AI for Java and Spring Development course.
 
