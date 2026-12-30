@@ -1,6 +1,6 @@
 # Customer Service Platform — System Design
 
-This folder documents the uploaded `customer-service-platform` Java project.
+This folder documents the `customer-service-platform` Java project.
 
 ## Start here
 1. [System overview](01-system-overview.md)
@@ -13,11 +13,14 @@ This folder documents the uploaded `customer-service-platform` Java project.
 8. [Architecture decisions](08-architecture-decisions.md)
 
 ## Important scope note
-The uploaded code is currently a **Java/Maven command-line batch application**. It reads feedback from `store_feedback.txt`, parses records, analyzes comments with Stanford CoreNLP, and writes a report to `sentiment_feedback_output.txt`. It does not currently contain a web server, REST endpoints, database, message broker, authentication, or a UI.
+The uploaded code is currently a **Java/Maven command-line batch application**. 
+It reads feedback from `store_feedback.txt`, parses records, analyzes comments with Stanford CoreNLP, and writes a report to `sentiment_feedback_output.txt`. 
+It does not currently contain a web server, REST endpoints, database, message broker, authentication, or a UI.
 
 This documentation separates:
 - **As-is**: behavior and components found in the uploaded source.
-- **Proposed**: a future service-oriented design that could evolve this project. Proposed components are recommendations, not existing functionality.
+- **Proposed**: a future service-oriented design that could evolve this project. 
+- Proposed components are recommendations, not existing functionality.
 
 ## Technology found in the project
 - Java 21 and Maven

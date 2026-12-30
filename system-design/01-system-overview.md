@@ -11,7 +11,9 @@ The application processes retail-store customer feedback and produces sentiment 
 - Writes a text report with summary statistics and detailed entries.
 
 ## Current execution model
-A user starts the Java `SentimentAnalyzer` main method. The process reads a configured input path, analyzes entries in-process, and writes a report file. There is no always-on server process.
+A user starts the Java `SentimentAnalyzer` main method. 
+The process reads a configured input path, analyzes entries in-process, and writes a report file. 
+There is no always-on server process.
 
 ## System context
 
@@ -28,7 +30,8 @@ flowchart LR
 ## Scope boundaries
 **In scope now:** file-based ingestion, parsing, sentiment classification, aggregation, report generation.
 
-**Not present in the uploaded implementation:** customer-facing web/mobile UI, ticket/case management, live chat, CRM integration, REST API, persistent database, event streaming, user identity and access management, deployment manifests, monitoring/alerting.
+**Not present in the uploaded implementation:** customer-facing web/mobile UI, ticket/case management, live chat, CRM integration, 
+REST API, persistent database, event streaming, user identity and access management, deployment manifests, monitoring/alerting.
 
 ## Key implementation entry points
 - `com.retailstore.App`: prints `Hello, world!`; it is not the processing entry point.

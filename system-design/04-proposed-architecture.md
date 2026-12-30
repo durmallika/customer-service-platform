@@ -1,6 +1,7 @@
 # 4. Proposed architecture (future evolution)
 
-This is a **recommended target design**, not a description of the uploaded implementation. It turns the batch processor into a small feedback-processing service while preserving the existing CoreNLP analysis capability.
+This is a **recommended target design**, not a description of the uploaded implementation. 
+It turns the batch processor into a small feedback-processing service while preserving the existing CoreNLP analysis capability.
 
 ## Goals
 - Accept feedback through a documented API as well as batch import.
@@ -38,7 +39,9 @@ flowchart LR
 7. Reporting endpoints query persisted results.
 
 ## Suggested deployment shape
-Start with a **modular monolith**: one deployable Spring Boot application containing API, application, domain, persistence, and worker modules. Add a separate worker deployment only when processing volume or resource isolation justifies it. Avoid introducing microservices before there is a scaling or ownership need.
+Start with a **modular monolith**: one deployable Spring Boot application containing API, application, domain, persistence, and worker modules. 
+Add a separate worker deployment only when processing volume or resource isolation justifies it. 
+Avoid introducing microservices before there is a scaling or ownership need.
 
 ## Logical modules
 - `feedback-api`: HTTP request/response and validation.

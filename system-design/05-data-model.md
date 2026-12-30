@@ -49,4 +49,5 @@ erDiagram
 - Consider storing analysis history separately if re-analysis across model versions is required.
 
 ## Data handling
-Customer names and free-text comments may contain personal information. Restrict access, avoid logging full comments, define retention rules, and use encryption in transit and at rest in a production deployment.
+Customer names and free-text comments may contain personal information.
+Restrict access, avoid logging full comments, define retention rules, and use encryption in transit and at rest in a production deployment.
